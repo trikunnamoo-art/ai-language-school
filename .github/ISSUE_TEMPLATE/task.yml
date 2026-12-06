@@ -1,0 +1,79 @@
+
+name: AI Development Task
+description: Create a structured task for the AI development team.
+title: "[TASK] "
+labels:
+  - task
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ## AI Language School - Task Request
+        Describe the task clearly so the assigned AI can understand it.
+
+  - type: input
+    id: task_id
+    attributes:
+      label: Task ID
+      description: Unique task identifier
+      placeholder: TASK-001
+    validations:
+      required: true
+
+  - type: textarea
+    id: objective
+    attributes:
+      label: Objective
+      description: What should this task achieve?
+      placeholder: Describe the objective.
+    validations:
+      required: true
+
+  - type: textarea
+    id: requirements
+    attributes:
+      label: Requirements
+      description: List the requirements and constraints.
+    validations:
+      required: true
+
+  - type: dropdown
+    id: agent
+    attributes:
+      label: Assigned AI Agent
+      options:
+        - ChatGPT
+        - Codex
+        - Claude
+        - Gemini
+        - AI Orchestrator
+    validations:
+      required: true
+
+  - type: dropdown
+    id: priority
+    attributes:
+      label: Priority
+      options:
+        - Low
+        - Medium
+        - High
+        - Critical
+    validations:
+      required: true
+
+  - type: textarea
+    id: deliverables
+    attributes:
+      label: Expected Deliverables
+      description: What should the AI produce?
+    validations:
+      required: true
+
+  - type: textarea
+    id: acceptance_criteria
+    attributes:
+      label: Acceptance Criteria
+      description: How will we determine that the task is complete?
+    validations:
+      required: true
